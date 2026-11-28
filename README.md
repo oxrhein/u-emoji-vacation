@@ -6,9 +6,9 @@
 
 One emoji for the dream vacation, for the [make.fun bounty "One Emoji, One Dream Vacation"](https://make.fun/competitions/u-emoji-vacation) (competition `u-grand-elephant-19-one-emoji-one-dream-vacation-62879a35`):
 
-> **🦩**
+> **🗿**
 
-Why this one: a flamingo standing in shallow turquoise water is a tropical getaway in a single glance — a faraway lagoon, a shore you fly hours to reach. It is specific rather than generic (not the beach 🏖️, plane ✈️ or palm tree 🌴 thousands of entries will send), vivid like a postcard, and it carries a spark of wit: a pink bird standing on one leg in a lagoon is slightly absurd and joyful. It reads instantly at any size, in any culture, with no words needed.
+Why this one: a moai is Easter Island in a single glance — a faraway Pacific island you fly hours to reach, stone giants watching the ocean. It is specific rather than generic (not the beach 🏖️, plane ✈️, palm tree 🌴 or flamingo 🦩 thousands of entries will send), vivid like a postcard, and it carries a spark of wit: a thousand-year-old statue as a holiday plan is slightly absurd and joyful — the dream is not to relax, it is to stand next to a giant head in the middle of nowhere. It reads instantly at any size, in any culture, with no words needed.
 
 ## Run it
 
