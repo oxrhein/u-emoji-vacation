@@ -74,6 +74,7 @@ def main() -> None:
     raw = target.read_bytes()
     assert raw == ENTRY_EMOJI.encode("utf-8"), "entry.txt is not byte-exact"
     assert not raw.startswith(b"\xef\xbb\xbf"), "entry.txt must have no BOM"
+    assert not raw.endswith(b"\n"), "entry.txt must not end with a newline"
     assert target.stat().st_size == len(raw) == 4
     print("wrote entry.txt:", ENTRY_EMOJI, "(4 bytes, no newline)")
 
